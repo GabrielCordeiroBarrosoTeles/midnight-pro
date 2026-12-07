@@ -1,0 +1,77 @@
+{
+  "name": "midnight-pro",
+  "displayName": "Midnight Pro",
+  "description": "Tema preto, minimalista e moderno + layout limpo aplicado por comando (e reversível).",
+  "version": "0.0.1",
+  "publisher": "GabrielCordeiro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro.git"
+  },
+  "homepage": "https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro#readme",
+  "bugs": {
+    "url": "https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro/issues"
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#0e0e0e",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "black",
+    "minimal",
+    "midnight"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Midnight Pro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-pro-color-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "midnightPro.applyLayout",
+        "title": "Aplicar layout",
+        "category": "Midnight Pro"
+      },
+      {
+        "command": "midnightPro.undoLayout",
+        "title": "Desfazer layout",
+        "category": "Midnight Pro"
+      },
+      {
+        "command": "midnightPro.restoreColorCustomizations",
+        "title": "Restaurar color customizations",
+        "category": "Midnight Pro"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package",
+    "test:e2e": "npm run compile && sh scripts/e2e.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/vscode": "~1.100.0",
+    "@vscode/vsce": "^3.6.0",
+    "typescript": "^5.8.3"
+  }
+}

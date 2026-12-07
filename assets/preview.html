@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1280px;height:800px;background:#0e0e0e;font:12px -apple-system,"Segoe UI",sans-serif;color:#8a8a8a;display:flex;flex-direction:column;overflow:hidden}
+.mono{font-family:"JetBrains Mono",Menlo,monospace}
+.title{height:38px;border-bottom:1px solid #1f1f1f;display:flex;align-items:center;padding:0 14px;gap:16px}
+.dots{display:flex;gap:8px}.dots i{width:12px;height:12px;border-radius:50%;background:#2a2a2a;display:block}
+.cc{margin:0 auto;width:420px;height:24px;border:1px solid #1f1f1f;background:#1a1a1a;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#8a8a8a}
+.main{flex:1;display:flex;min-height:0}
+.side{width:250px;border-right:1px solid #1f1f1f;display:flex;flex-direction:column}
+.acts{height:34px;display:flex;align-items:center;gap:18px;padding:0 14px;border-bottom:1px solid #1f1f1f}
+.acts b{width:14px;height:14px;border-radius:3px;border:1.5px solid #5a5a5a;display:block}
+.acts b.on{border-color:#d4d4d4;box-shadow:0 9px 0 -7px #7aa2f7}
+.sec{padding:10px 14px 6px;color:#d4d4d4;font-size:11px;letter-spacing:.06em;font-weight:600}
+.tree div{padding:3px 14px;white-space:nowrap}.tree .sel{background:#1c1c1c;color:#fff}
+.tree .m{color:#7aa2f7}.tree .a{color:#9ece6a}
+.ed{flex:1;display:flex;flex-direction:column;min-width:0}
+.tabs{height:34px;display:flex;border-bottom:1px solid #1f1f1f}
+.tab{padding:0 16px;display:flex;align-items:center;border-right:1px solid #1f1f1f;color:#5a5a5a}
+.tab.on{background:#141414;color:#d4d4d4;box-shadow:inset 0 1px 0 #7aa2f7;margin-bottom:-1px}
+.bc{height:24px;background:#141414;color:#5a5a5a;padding:0 16px;display:flex;align-items:center}
+.code{flex:1;background:#141414;font-size:13px;line-height:1.6;padding:6px 0;color:#d4d4d4}
+.l{display:block;white-space:pre}.l .n{display:inline-block;width:52px;text-align:right;padding-right:22px;color:#3a3a3a}.l.cur{background:#1c1c1c}.l.cur .n{color:#8a8a8a}
+.c{color:#6a6a6a;font-style:italic}.s{color:#9ece6a}.k{color:#bb9af7}.f{color:#7aa2f7}.t{color:#2ac3de}.num{color:#ff9e64}.p{color:#8a8a8a}.pr{color:#c0caf5}
+.caret{display:inline-block;width:2px;height:16px;background:#7aa2f7;vertical-align:-3px}
+.panel{height:190px;border-top:1px solid #1f1f1f;background:#0e0e0e;display:flex;flex-direction:column}
+.ptabs{height:32px;display:flex;gap:18px;align-items:center;padding:0 16px;font-size:11px;letter-spacing:.04em}
+.ptabs .on{color:#d4d4d4;box-shadow:0 9px 0 -7px #7aa2f7}
+.term{padding:4px 16px;font-size:12.5px;line-height:1.6;color:#d4d4d4}
+.status{height:24px;border-top:1px solid #1f1f1f;display:flex;align-items:center;gap:16px;padding:0 12px;font-size:11.5px}
+.status .r{margin-left:auto;display:flex;gap:16px}
+.toast{position:absolute;right:18px;bottom:40px;width:400px;background:#1a1a1a;border:1px solid #1f1f1f;border-radius:6px;padding:14px;box-shadow:0 8px 24px #00000099;color:#d4d4d4}
+.toast .row{display:flex;gap:10px;align-items:center}.toast .i{width:14px;height:14px;border-radius:50%;border:2px solid #7aa2f7}
+.btns{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+.btn{padding:4px 12px;border-radius:4px;background:#7aa2f7;color:#0e0e0e;font-weight:500}.btn.sec{background:#1f1f1f;color:#d4d4d4}
+</style></head><body>
+<div class="title"><div class="dots"><i></i><i></i><i></i></div><div class="cc">⌕&nbsp; midnight-pro</div><div style="width:52px"></div></div>
+<div class="main">
+ <div class="side">
+  <div class="acts"><b class="on"></b><b></b><b></b><b></b><b></b></div>
+  <div class="sec">MIDNIGHT-PRO</div>
+  <div class="tree">
+   <div>›&nbsp; images</div><div>⌄&nbsp; src</div>
+   <div style="padding-left:32px">⌄&nbsp; test</div>
+   <div style="padding-left:50px">e2e.ts</div>
+   <div style="padding-left:32px">colorCustomizations.ts</div>
+   <div style="padding-left:32px">constants.ts</div>
+   <div style="padding-left:32px">extension.ts</div>
+   <div class="sel m" style="padding-left:32px">layout.ts&nbsp;&nbsp;M</div>
+   <div style="padding-left:32px">onboarding.ts</div>
+   <div class="a" style="padding-left:32px">settings.ts&nbsp;&nbsp;U</div>
+   <div>›&nbsp; themes</div><div>package.json</div><div>README.md</div>
+  </div>
+ </div>
+ <div class="ed">
+  <div class="tabs"><div class="tab on">layout.ts</div><div class="tab">constants.ts</div><div class="tab">package.json</div></div>
+  <div class="bc">src › layout.ts › applyLayout</div>
+  <div class="code mono">
+<div class="l"><span class="n">1</span><span class="k">import</span> <span class="p">*</span> <span class="k">as</span> vscode <span class="k">from</span> <span class="s">'vscode'</span><span class="p">;</span></div>
+<div class="l"><span class="n">2</span><span class="k">import</span> <span class="p">{</span> LAYOUT_SETTINGS<span class="p">,</span> STATE_KEYS <span class="p">}</span> <span class="k">from</span> <span class="s">'./constants'</span><span class="p">;</span></div>
+<div class="l"><span class="n">3</span></div>
+<div class="l"><span class="n">4</span><span class="c">// Saves the user's current values once, then writes the layout.</span></div>
+<div class="l"><span class="n">5</span><span class="k">export async function</span> <span class="f">applyLayout</span><span class="p">(</span><span style="font-style:italic">context</span><span class="p">:</span> <span class="t">vscode.ExtensionContext</span><span class="p">):</span> <span class="t">Promise</span><span class="p">&lt;</span><span class="t">void</span><span class="p">&gt; {</span></div>
+<div class="l"><span class="n">6</span>  <span class="k">await</span> <span class="f">ensureBackup</span><span class="p">(</span>context<span class="p">);</span></div>
+<div class="l cur"><span class="n">7</span>  <span class="k">for</span> <span class="p">(</span><span class="k">const</span> <span class="p">{</span> <span class="pr">key</span><span class="p">,</span> <span class="pr">value</span> <span class="p">}</span> <span class="k">of</span> LAYOUT_SETTINGS<span class="p">) {</span><span class="caret"></span></div>
+<div class="l"><span class="n">8</span>    <span class="k">await</span> <span class="f">writeUserSetting</span><span class="p">(</span>key<span class="p">,</span> value<span class="p">);</span></div>
+<div class="l"><span class="n">9</span>  <span class="p">}</span></div>
+<div class="l"><span class="n">10</span><span class="p">}</span></div>
+<div class="l"><span class="n">11</span></div>
+<div class="l"><span class="n">12</span><span class="k">const</span> <span class="num">TREE_INDENT</span> <span class="p">=</span> <span class="num">14</span><span class="p">;</span></div>
+<div class="l"><span class="n">13</span><span class="k">const</span> <span class="num">LINE_HEIGHT</span> <span class="p">=</span> <span class="num">1.6</span><span class="p">;</span></div>
+  </div>
+  <div class="panel">
+   <div class="ptabs"><span>PROBLEMS</span><span>OUTPUT</span><span class="on">TERMINAL</span></div>
+   <div class="term mono">
+    <div><span style="color:#9ece6a">➜</span> <span style="color:#2ac3de">midnight-pro</span> npm run package</div>
+    <div style="color:#8a8a8a">Executing prepublish script 'npm run vscode:prepublish'...</div>
+    <div><span style="color:#9ece6a">DONE</span> Packaged: midnight-pro-0.0.1.vsix <span style="color:#8a8a8a">(12 files)</span></div>
+    <div><span style="color:#9ece6a">➜</span> <span style="color:#2ac3de">midnight-pro</span> <span class="caret"></span></div>
+   </div>
+  </div>
+ </div>
+</div>
+<div class="status"><span>⎇ main</span><span>⊘ 0 &nbsp;⚠ 0</span><div class="r"><span>Ln 7, Col 48</span><span>Spaces: 2</span><span>UTF-8</span><span>TypeScript</span></div></div>
+<div class="toast"><div class="row"><span class="i"></span>Aplicar o layout Midnight Pro?</div><div class="btns"><span class="btn sec">Agora não</span><span class="btn">Aplicar</span></div></div>
+</body></html>
