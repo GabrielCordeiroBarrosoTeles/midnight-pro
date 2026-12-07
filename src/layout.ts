@@ -18,7 +18,7 @@ function snapshotCurrentSettings(): LayoutBackup {
 
 /**
  * Saves the user's current values once. If the layout is already applied, the original
- * backup is kept so re-applying never overwrites it with Midnight Pro's own values.
+ * backup is kept so re-applying never overwrites it with Caret Midnight's own values.
  */
 async function ensureBackup(context: vscode.ExtensionContext): Promise<void> {
   if (getBackup(context)) {

@@ -8,7 +8,7 @@ TMP="$(mktemp -d)"
 USER_DIR="$TMP/user-data"
 SETTINGS="$USER_DIR/User/settings.json"
 ORIGINAL="$TMP/original-settings.json"
-export MIDNIGHT_E2E_OUT="$TMP/result.txt"
+export CARET_E2E_OUT="$TMP/result.txt"
 
 mkdir -p "$USER_DIR/User"
 # Mix of: keys the layout touches with custom values, a key it touches that is absent, an unrelated key.
@@ -31,7 +31,7 @@ code --new-window --wait \
   --extensionDevelopmentPath="$ROOT" \
   --extensionTestsPath="$ROOT/out/test/e2e.js" || true
 
-echo "Extension test result: $(cat "$MIDNIGHT_E2E_OUT" 2>/dev/null || echo 'NO RESULT')"
+echo "Extension test result: $(cat "$CARET_E2E_OUT" 2>/dev/null || echo 'NO RESULT')"
 
 node -e '
 const fs = require("fs");
@@ -41,5 +41,5 @@ if (sort(a) !== sort(b)) { console.error("settings.json DIFFERS\n--- original\n"
 console.log("settings.json restored to original state: OK");
 ' "$ORIGINAL" "$SETTINGS"
 
-grep -q '^PASS$' "$MIDNIGHT_E2E_OUT"
+grep -q '^PASS$' "$CARET_E2E_OUT"
 rm -rf "$TMP"

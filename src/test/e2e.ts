@@ -26,7 +26,7 @@ async function runScenario(): Promise<void> {
   await vscode.commands.executeCommand(COMMANDS.applyLayout);
   assertLayoutApplied();
 
-  // Re-applying must keep the original backup instead of saving Midnight Pro's own values.
+  // Re-applying must keep the original backup instead of saving Caret Midnight's own values.
   await vscode.commands.executeCommand(COMMANDS.applyLayout);
   assertLayoutApplied();
 
@@ -36,7 +36,7 @@ async function runScenario(): Promise<void> {
 
 /** Entry point called by VS Code when launched with --extensionTestsPath. */
 export async function run(): Promise<void> {
-  const outFile = process.env.MIDNIGHT_E2E_OUT;
+  const outFile = process.env.CARET_E2E_OUT;
   try {
     await runScenario();
     if (outFile) writeFileSync(outFile, 'PASS');

@@ -1,6 +1,6 @@
 {
-  "name": "midnight-pro",
-  "displayName": "Midnight Pro",
+  "name": "caret-midnight",
+  "displayName": "Caret Midnight",
   "description": "Tema preto, minimalista e moderno + layout limpo aplicado por comando (e reversível).",
   "version": "0.0.1",
   "publisher": "GabrielCordeiro",
@@ -38,26 +38,26 @@
   "contributes": {
     "themes": [
       {
-        "label": "Midnight Pro",
+        "label": "Caret Midnight",
         "uiTheme": "vs-dark",
-        "path": "./themes/midnight-pro-color-theme.json"
+        "path": "./themes/caret-midnight-color-theme.json"
       }
     ],
     "commands": [
       {
-        "command": "midnightPro.applyLayout",
+        "command": "caretMidnight.applyLayout",
         "title": "Aplicar layout",
-        "category": "Midnight Pro"
+        "category": "Caret Midnight"
       },
       {
-        "command": "midnightPro.undoLayout",
+        "command": "caretMidnight.undoLayout",
         "title": "Desfazer layout",
-        "category": "Midnight Pro"
+        "category": "Caret Midnight"
       },
       {
-        "command": "midnightPro.restoreColorCustomizations",
+        "command": "caretMidnight.restoreColorCustomizations",
         "title": "Restaurar color customizations",
-        "category": "Midnight Pro"
+        "category": "Caret Midnight"
       }
     ]
   },

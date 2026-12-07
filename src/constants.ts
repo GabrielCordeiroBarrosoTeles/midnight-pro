@@ -1,15 +1,15 @@
-export const THEME_NAME = 'Midnight Pro';
+export const THEME_NAME = 'Caret Midnight';
 
 export const COMMANDS = {
-  applyLayout: 'midnightPro.applyLayout',
-  undoLayout: 'midnightPro.undoLayout',
-  restoreColorCustomizations: 'midnightPro.restoreColorCustomizations',
+  applyLayout: 'caretMidnight.applyLayout',
+  undoLayout: 'caretMidnight.undoLayout',
+  restoreColorCustomizations: 'caretMidnight.restoreColorCustomizations',
 } as const;
 
 export const STATE_KEYS = {
-  layoutBackup: 'midnightPro.layoutBackup',
-  firstRunAnswered: 'midnightPro.firstRunAnswered',
-  colorCustomizationsBackup: 'midnightPro.colorCustomizationsBackup',
+  layoutBackup: 'caretMidnight.layoutBackup',
+  firstRunAnswered: 'caretMidnight.firstRunAnswered',
+  colorCustomizationsBackup: 'caretMidnight.colorCustomizationsBackup',
 } as const;
 
 export const COLOR_CUSTOMIZATIONS_KEY = 'workbench.colorCustomizations';
@@ -42,18 +42,18 @@ export const LAYOUT_SETTINGS: readonly LayoutSetting[] = [
 ];
 
 export const MESSAGES = {
-  firstRunPrompt: 'Aplicar o layout Midnight Pro?',
+  firstRunPrompt: 'Aplicar o layout Caret Midnight?',
   firstRunApply: 'Aplicar',
   firstRunDecline: 'Agora não',
-  layoutApplied: 'Layout Midnight Pro aplicado. Use "Midnight Pro: Desfazer layout" para voltar.',
-  layoutUndone: 'Layout Midnight Pro desfeito. Suas configurações anteriores foram restauradas.',
-  nothingToUndo: 'Nada para desfazer: o layout Midnight Pro não está aplicado.',
+  layoutApplied: 'Layout Caret Midnight aplicado. Use "Caret Midnight: Desfazer layout" para voltar.',
+  layoutUndone: 'Layout Caret Midnight desfeito. Suas configurações anteriores foram restauradas.',
+  nothingToUndo: 'Nada para desfazer: o layout Caret Midnight não está aplicado.',
   colorCustomizationsFound:
-    'Você tem "workbench.colorCustomizations" nas configurações de usuário, o que sobrescreve cores do tema Midnight Pro.',
+    'Você tem "workbench.colorCustomizations" nas configurações de usuário, o que sobrescreve cores do tema Caret Midnight.',
   colorCustomizationsMove: 'Mover para backup e limpar',
   colorCustomizationsKeep: 'Manter',
   colorCustomizationsMoved:
-    'Cores movidas para backup. Use "Midnight Pro: Restaurar color customizations" para trazê-las de volta.',
+    'Cores movidas para backup. Use "Caret Midnight: Restaurar color customizations" para trazê-las de volta.',
   colorCustomizationsRestored: 'Color customizations restauradas.',
   noColorBackup: 'Não há backup de color customizations para restaurar.',
 } as const;

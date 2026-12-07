@@ -1,51 +1,87 @@
-# Midnight Pro
+<p align="center">
+  <img src="images/banner.png" alt="Caret Midnight">
+</p>
 
-Tema **preto, minimalista e moderno** para o VS Code, acompanhado de um layout limpo que você aplica e desfaz por comando, sem mudar nada nas suas configurações à força.
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="https://img.shields.io/visual-studio-marketplace/v/GabrielCordeiro.caret-midnight?style=flat-square&label=marketplace&color=7aa2f7&labelColor=0e0e0e" alt="Marketplace"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight"><img src="https://img.shields.io/visual-studio-marketplace/i/GabrielCordeiro.caret-midnight?style=flat-square&label=installs&color=7aa2f7&labelColor=0e0e0e" alt="Installs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/GabrielCordeiroBarrosoTeles/midnight-pro?style=flat-square&color=7aa2f7&labelColor=0e0e0e" alt="MIT"></a>
+</p>
 
-![Midnight Pro: editor, sidebar, terminal e notificação de onboarding](images/preview.png)
+Tema escuro pro VS Code. Fundo quase preto, um azul só pra destaque e mais nada.
 
-> A imagem acima é um mockup renderizado com a paleta exata do tema.
+Fiz porque cansei de tema "dark" que na verdade é cinza-azulado, e de status bar ficando laranja toda vez que abro o debug.
 
-## Paleta
+![Caret Midnight](images/preview.png)
 
-| Uso | Cor |
-|---|---|
-| Barras (activity, side, title, status, panel, terminal, abas inativas) | `#0e0e0e` |
-| Editor, aba ativa, breadcrumb | `#141414` |
-| Bordas | `#1f1f1f` |
-| Inputs, dropdowns, widgets, hover | `#1a1a1a` |
-| Linha atual / seleção | `#1c1c1c` / `#264f7855` |
-| Texto principal / secundário / desabilitado | `#d4d4d4` / `#8a8a8a` / `#5a5a5a` |
-| Destaque | `#7aa2f7` |
+## Instalar
 
-Sintaxe: comentário `#6a6a6a` itálico · string `#9ece6a` · keyword `#bb9af7` · função `#7aa2f7` · tipo `#2ac3de` · número `#ff9e64` · variável `#d4d4d4`.
+Procure **Caret Midnight** na aba de extensões, ou:
 
-## Comandos
+```bash
+code --install-extension GabrielCordeiro.caret-midnight
+```
 
-| Comando | O que faz |
-|---|---|
-| `Midnight Pro: Aplicar layout` | Salva os valores atuais e grava o layout nas configurações de usuário |
-| `Midnight Pro: Desfazer layout` | Restaura exatamente os valores salvos (chaves que não existiam são removidas) |
-| `Midnight Pro: Restaurar color customizations` | Devolve as `workbench.colorCustomizations` que foram movidas para backup |
+Na primeira vez ele pergunta se você quer aplicar o layout. Se disser que não, fica só o tema e ele não pergunta de novo.
 
-Na primeira ativação, a extensão pergunta uma única vez se você quer aplicar o layout.
+Recomendo a fonte [JetBrains Mono](https://www.jetbrains.com/lp/mono/). Sem ela cai pra Menlo.
 
-### O que o layout altera
+## Layout
 
-`workbench.colorTheme`, `workbench.activityBar.location: top`, `window.commandCenter`, `window.titleBarStyle: custom`, minimap desligado, `editor.fontSize: 13`, `editor.lineHeight: 1.6`, `editor.fontFamily: 'JetBrains Mono', Menlo, monospace`, `renderLineHighlight: line`, guias de indentação, `workbench.tree.indent: 14`, guias da árvore só no hover, cursor suave e smooth scrolling em editor, listas e terminal.
+Além do tema, tem um comando que ajusta o editor do jeito que eu uso: activity bar em cima, command center, sem minimap, fonte 13 com line-height 1.6, cursor suave e smooth scroll.
 
-> Instale a fonte [JetBrains Mono](https://www.jetbrains.com/lp/mono/) para o visual completo. Sem ela, o VS Code usa Menlo.
+Ele não mexe em nada sozinho. Você roda **Caret Midnight: Aplicar layout** quando quiser, e **Caret Midnight: Desfazer layout** volta suas configurações exatamente como estavam (inclusive remove as que você não tinha).
 
-### `workbench.colorCustomizations`
+<details>
+<summary>Lista completa do que o layout altera</summary>
 
-Se você tiver cores personalizadas nas configurações de usuário, elas sobrescrevem o tema. Ao aplicar o layout, a extensão avisa e oferece mover essas cores para um backup interno (globalState) e limpar a configuração. O comando de restauração traz as cores de volta.
+```jsonc
+{
+  "workbench.colorTheme": "Caret Midnight",
+  "workbench.activityBar.location": "top",
+  "window.commandCenter": true,
+  "window.titleBarStyle": "custom",
+  "editor.minimap.enabled": false,
+  "editor.fontSize": 13,
+  "editor.lineHeight": 1.6,
+  "editor.fontFamily": "'JetBrains Mono', Menlo, monospace",
+  "editor.renderLineHighlight": "line",
+  "editor.guides.indentation": true,
+  "workbench.tree.indent": 14,
+  "workbench.tree.renderIndentGuides": "onHover",
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "workbench.list.smoothScrolling": true,
+  "terminal.integrated.smoothScrolling": true
+}
+```
 
-## Desenvolvimento
+</details>
+
+Se você tiver `workbench.colorCustomizations` no settings, essas cores passam por cima do tema. A extensão avisa e oferece guardar elas num backup. Pra trazer de volta: **Caret Midnight: Restaurar color customizations**.
+
+## Cores
+
+![Paleta](images/palette.png)
+
+O tema cobre sintaxe, semantic tokens, diff, git, terminal (16 cores ANSI), peek view, notificações e menus. Se alguma linguagem ficar estranha, [abre uma issue](https://github.com/GabrielCordeiroBarrosoTeles/midnight-pro/issues) com print que eu ajusto.
+
+## Rodando local
 
 ```bash
 npm install
-npm run compile      # ou: npm run watch
-npm run test:e2e     # Extension Development Host isolado: aplica, reaplica, desfaz e compara o settings.json
-npm run package      # gera midnight-pro-0.0.1.vsix
-code --install-extension midnight-pro-0.0.1.vsix
+npm run watch      # F5 abre o Extension Development Host
+npm run test:e2e   # aplica, desfaz e confere se o settings.json voltou igual
+npm run package    # gera o .vsix
 ```
+
+## Apoiar
+
+Se curtiu e quiser pagar um café: [GitHub Sponsors](https://github.com/sponsors/GabrielCordeiroBarrosoTeles) ou PIX pelo QR code.
+
+<img src="images/pix-card.png" width="200" alt="QR code PIX">
+
+## Licença
+
+MIT
